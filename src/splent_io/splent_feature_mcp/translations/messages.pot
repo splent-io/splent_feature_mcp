@@ -1,0 +1,86 @@
+# Translations template for PROJECT.
+# Copyright (C) 2026 ORGANIZATION
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-11-24 14:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: src/splent_io/splent_feature_mcp/__init__.py:35
+#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:3
+#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:7
+msgid "Connect an assistant"
+msgstr ""
+
+#: src/splent_io/splent_feature_mcp/routes.py:85
+msgid "This origin may not call the MCP endpoint."
+msgstr ""
+
+#: src/splent_io/splent_feature_mcp/routes.py:133
+#, python-format
+msgid "This token cannot use %(tool)s: it needs the scope %(scope)s."
+msgstr ""
+
+#: src/splent_io/splent_feature_mcp/routes.py:171
+msgid "This MCP server answers POST only."
+msgstr ""
+
+#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:8
+msgid ""
+"An assistant that speaks MCP (Claude, for example) can use this site for "
+"you: it sees what you see and acts as you."
+msgstr ""
+
+#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:13
+msgid "Create an API token with the scopes of the tools you want it to use."
+msgstr ""
+
+#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:14
+msgid "New API token"
+msgstr ""
+
+#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:17
+msgid "Give the assistant this address and the token:"
+msgstr ""
+
+#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:21
+msgid "In Claude Code, for example:"
+msgstr ""
+
+#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:22
+msgid "your token"
+msgstr ""
+
+#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:26
+msgid "What it can do"
+msgstr ""
+
+#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:35
+msgid "reads"
+msgstr ""
+
+#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:35
+msgid "changes things"
+msgstr ""
+
+#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:43
+msgid "No feature of this site offers tools yet."
+msgstr ""
+
+#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:45
+msgid ""
+"A token only reaches the tools whose scope it carries. Revoke it from "
+"your tokens whenever you want."
+msgstr ""
+

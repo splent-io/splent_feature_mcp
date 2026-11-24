@@ -1,0 +1,46 @@
+{% extends shell('app') %}
+
+{% block title %}{{ _('Connect an assistant') }}{% endblock %}
+
+{% block content %}
+<div class="mb-4">
+    <h1 class="h2 mb-1"><b>{{ _('Connect an assistant') }}</b></h1>
+    <p class="text-muted mb-0">{{ _('An assistant that speaks MCP (Claude, for example) can use this site for you: it sees what you see and acts as you.') }}</p>
+</div>
+
+<ol class="mb-4">
+    <li class="mb-3">
+        {{ _('Create an API token with the scopes of the tools you want it to use.') }}
+        <a class="btn btn-sm btn-outline-primary ms-2" href="{{ url_for('apikeys.new') }}">{{ _('New API token') }}</a>
+    </li>
+    <li class="mb-3">
+        {{ _('Give the assistant this address and the token:') }}
+        <pre class="bg-body-tertiary border rounded p-2 mt-2 mb-0"><code>{{ endpoint_url }}</code></pre>
+    </li>
+    <li>
+        {{ _('In Claude Code, for example:') }}
+        <pre class="bg-body-tertiary border rounded p-2 mt-2 mb-0"><code>claude mcp add --transport http {{ server_name }} {{ endpoint_url }} --header "Authorization: Bearer <{{ _('your token') }}>"</code></pre>
+    </li>
+</ol>
+
+<h2 class="h5 fw-bold">{{ _('What it can do') }}</h2>
+{% if tools %}
+<ul class="list-group mb-3">
+    {% for tool in tools %}
+    <li class="list-group-item">
+        <div class="d-flex flex-wrap justify-content-between gap-2">
+            <b>{{ tool.title or tool.name }}</b>
+            <span class="d-flex gap-1">
+                <code class="small">{{ tool.scope }}</code>
+                {% if tool.read_only %}<span class="badge bg-success-subtle text-success-emphasis">{{ _('reads') }}</span>{% else %}<span class="badge bg-warning-subtle text-warning-emphasis">{{ _('changes things') }}</span>{% endif %}
+            </span>
+        </div>
+        <div class="small text-muted">{{ tool.description }}</div>
+    </li>
+    {% endfor %}
+</ul>
+{% else %}
+<p class="text-muted">{{ _('No feature of this site offers tools yet.') }}</p>
+{% endif %}
+<p class="small text-muted">{{ _('A token only reaches the tools whose scope it carries. Revoke it from your tokens whenever you want.') }}</p>
+{% endblock %}

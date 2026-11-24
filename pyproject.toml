@@ -5,6 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "splent_feature_mcp"
 version = "0.0.1"
+description = "SPLENT feature: the product as a Model Context Protocol (MCP) server for assistants"
 readme = "README.md"
 requires-python = ">=3.13"
 license = "LGPL-3.0-or-later"
@@ -39,23 +40,35 @@ exclude = ["*.tests", "*.tests.*"]
 cli_version = "1.69.1"
 
 [tool.splent.contract]
-description = "mcp feature"
+description = "The product as a Model Context Protocol server: an endpoint where an assistant uses, with an API token, the tools the other features declare in their mcp_tools.py"
+archetype = "light"
+category = "integration"
+tags = ["mcp", "api", "assistants", "ai"]
 
 [tool.splent.contract.provides]
-routes = ["/mcp"]
+routes = ["/mcp", "/mcp/connect"]
 blueprints = ["mcp_bp"]
 models = []
 commands = []
+translations = ["es"]
 
 [tool.splent.contract.requires]
-features = []
-env_vars = []
+features = ["auth", "apikeys"]
+env_vars = ["MCP_INSTRUCTIONS", "MCP_SERVER_NAME", "MCP_TOOLS"]
 
 [tool.splent.contract.extensible]
 services = []
-templates = []
+templates = ["mcp/connect.html"]
 models = []
 hooks = []
 routes = false
 
 [tool.splent.config]
+# The tools the product offers, comma separated (their names); empty offers
+# every tool its features declare in their mcp_tools.py.
+MCP_TOOLS = ""
+# The name the server gives itself to the assistant; empty is <SPLENT_APP>-mcp.
+MCP_SERVER_NAME = ""
+# What the server tells the assistant when it connects; empty says whose
+# tools they are and that each acts as the token's account.
+MCP_INSTRUCTIONS = ""
