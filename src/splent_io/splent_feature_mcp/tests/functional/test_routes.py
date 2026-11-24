@@ -1,6 +1,7 @@
 """The endpoint over HTTP, with apikeys tokens."""
 
 import json
+from splent_framework.helpers.test_helpers_auth import login
 
 
 def _post(client, token, message, **headers):
@@ -172,3 +173,14 @@ def test_what_the_transport_refuses(test_client, reader_token):
 def test_the_connect_page_needs_an_account(test_client):
     response = test_client.get("/mcp/connect")
     assert response.status_code == 302
+
+
+def test_the_connect_page_warns_that_what_it_reads_leaves_the_site(
+    test_client, person, test_app, monkeypatch
+):
+    monkeypatch.setitem(test_app.config, "BABEL_DEFAULT_LOCALE", "en")
+    login(test_client, "ada@example.com", "correct horse battery")
+    html = test_client.get("/mcp/connect").get_data(as_text=True)
+    assert "What it reads leaves this site." in html
+    assert "goes to the company that runs it" in html
+    assert html.index("leaves this site") < html.index("<ol")

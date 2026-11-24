@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-11-24 14:00+0000\n"
+"POT-Creation-Date: 2026-11-24 20:55+0000\n"
 "PO-Revision-Date: 2026-11-24 14:00+0000\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: es\n"
@@ -16,7 +16,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.18.0\n"
+"Generated-By: Babel 2.17.0\n"
 
 #: src/splent_io/splent_feature_mcp/__init__.py:35
 #: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:3
@@ -42,52 +42,66 @@ msgid ""
 "An assistant that speaks MCP (Claude, for example) can use this site for "
 "you: it sees what you see and acts as you."
 msgstr ""
-"Un asistente que hable MCP (Claude, por ejemplo) puede usar este sitio por "
-"ti: ve lo que tú ves y actúa como tú."
+"Un asistente que hable MCP (Claude, por ejemplo) puede usar este sitio "
+"por ti: ve lo que tú ves y actúa como tú."
+
+#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:12
+msgid "What it reads leaves this site."
+msgstr "Lo que lee sale de este sitio."
 
 #: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:13
+msgid ""
+"Whatever the assistant reads through these tools goes to the company that"
+" runs it, under that company's terms. Connect only an assistant you would"
+" trust with it, and only the scopes you need."
+msgstr ""
+"Todo lo que el asistente lee con estas herramientas va a la empresa que "
+"lo ofrece, con sus condiciones. Conecta solo un asistente al que se lo "
+"confiarías, y solo con los permisos que necesites."
+
+#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:18
 msgid "Create an API token with the scopes of the tools you want it to use."
 msgstr ""
-"Crea un token de API con los permisos de las herramientas que quieras que "
-"use."
+"Crea un token de API con los permisos de las herramientas que quieras que"
+" use."
 
-#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:14
+#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:19
 msgid "New API token"
 msgstr "Nuevo token de API"
 
-#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:17
+#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:22
 msgid "Give the assistant this address and the token:"
 msgstr "Dale al asistente esta dirección y el token:"
 
-#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:21
+#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:26
 msgid "In Claude Code, for example:"
 msgstr "En Claude Code, por ejemplo:"
 
-#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:22
+#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:27
 msgid "your token"
 msgstr "tu token"
 
-#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:26
+#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:31
 msgid "What it can do"
 msgstr "Qué puede hacer"
 
-#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:35
+#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:40
 msgid "reads"
 msgstr "consulta"
 
-#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:35
+#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:40
 msgid "changes things"
 msgstr "hace cambios"
 
-#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:43
+#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:48
 msgid "No feature of this site offers tools yet."
 msgstr "Ninguna parte de este sitio ofrece herramientas todavía."
 
-#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:45
+#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:50
 msgid ""
-"A token only reaches the tools whose scope it carries. Revoke it from your "
-"tokens whenever you want."
+"A token only reaches the tools whose scope it carries. Revoke it from "
+"your tokens whenever you want."
 msgstr ""
-"Un token solo llega a las herramientas cuyo permiso lleva. Revócalo desde "
-"tus tokens cuando quieras."
+"Un token solo llega a las herramientas cuyo permiso lleva. Revócalo desde"
+" tus tokens cuando quieras."
 

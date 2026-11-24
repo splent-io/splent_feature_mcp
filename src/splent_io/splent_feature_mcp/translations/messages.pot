@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-11-24 14:00+0000\n"
+"POT-Creation-Date: 2026-11-24 20:55+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -42,43 +42,54 @@ msgid ""
 "you: it sees what you see and acts as you."
 msgstr ""
 
+#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:12
+msgid "What it reads leaves this site."
+msgstr ""
+
 #: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:13
+msgid ""
+"Whatever the assistant reads through these tools goes to the company that"
+" runs it, under that company's terms. Connect only an assistant you would"
+" trust with it, and only the scopes you need."
+msgstr ""
+
+#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:18
 msgid "Create an API token with the scopes of the tools you want it to use."
 msgstr ""
 
-#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:14
+#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:19
 msgid "New API token"
 msgstr ""
 
-#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:17
+#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:22
 msgid "Give the assistant this address and the token:"
 msgstr ""
 
-#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:21
+#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:26
 msgid "In Claude Code, for example:"
 msgstr ""
 
-#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:22
+#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:27
 msgid "your token"
 msgstr ""
 
-#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:26
+#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:31
 msgid "What it can do"
 msgstr ""
 
-#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:35
+#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:40
 msgid "reads"
 msgstr ""
 
-#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:35
+#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:40
 msgid "changes things"
 msgstr ""
 
-#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:43
+#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:48
 msgid "No feature of this site offers tools yet."
 msgstr ""
 
-#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:45
+#: src/splent_io/splent_feature_mcp/templates/mcp/connect.html:50
 msgid ""
 "A token only reaches the tools whose scope it carries. Revoke it from "
 "your tokens whenever you want."
