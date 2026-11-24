@@ -34,7 +34,10 @@ def init_feature(app):
         "mcp_connect",
         _l("Connect an assistant"),
         endpoint="mcp.connect",
-        icon="bot",
+        # A name Feather and Lucide both have: a shell that draws Feather in
+        # the browser stops at the first name it lacks ("bot" was one), and
+        # every icon after it in the menu goes blank.
+        icon="link",
         section="developer",
         order=40,
     )

@@ -185,3 +185,12 @@ def test_the_connect_page_warns_that_what_it_reads_leaves_the_site(
     assert "goes to the company that runs it" in html
     # Before the steps that connect it, whatever the shell puts above.
     assert html.index("leaves this site") < html.index("Create an API token")
+
+
+def test_the_menu_entry_has_an_icon_every_shell_draws():
+    """Feather (drawn in the browser by some shells) lacks Lucide's newer
+    names, and stops at the first one: the icons after it go blank."""
+    from splent_framework.nav import menu_registry
+
+    entry = menu_registry._items["mcp_connect"]
+    assert entry.icon == "link"
