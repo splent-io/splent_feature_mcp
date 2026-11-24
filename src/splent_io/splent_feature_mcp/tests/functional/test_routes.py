@@ -183,4 +183,5 @@ def test_the_connect_page_warns_that_what_it_reads_leaves_the_site(
     html = test_client.get("/mcp/connect").get_data(as_text=True)
     assert "What it reads leaves this site." in html
     assert "goes to the company that runs it" in html
-    assert html.index("leaves this site") < html.index("<ol")
+    # Before the steps that connect it, whatever the shell puts above.
+    assert html.index("leaves this site") < html.index("Create an API token")
