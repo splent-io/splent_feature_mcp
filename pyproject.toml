@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "splent_feature_mcp"
-version = "0.0.1"
+version = "0.1.0"
 description = "SPLENT feature: the product as a Model Context Protocol (MCP) server for assistants"
 readme = "README.md"
 requires-python = ">=3.13"
@@ -46,22 +46,27 @@ category = "integration"
 tags = ["mcp", "api", "assistants", "ai"]
 
 [tool.splent.contract.provides]
-routes = ["/mcp", "/mcp/connect"]
+routes     = ["/mcp", "/mcp/connect"]
 blueprints = ["mcp_bp"]
-models = []
-commands = []
+models     = []
+commands   = []
+hooks      = []
+services   = []
+signals    = []
 translations = ["es"]
+docker     = []
 
 [tool.splent.contract.requires]
-features = ["auth", "apikeys"]
-env_vars = ["MCP_INSTRUCTIONS", "MCP_SERVER_NAME", "MCP_TOOLS"]
+features = ["apikeys"]
+env_vars = ["MCP_INSTRUCTIONS", "MCP_SERVER_NAME", "MCP_TOOLS", "SPLENT_APP"]
+signals  = []
 
 [tool.splent.contract.extensible]
-services = []
+services  = []
 templates = ["mcp/connect.html"]
-models = []
-hooks = []
-routes = false
+models    = []
+hooks     = []
+routes    = true
 
 [tool.splent.config]
 # The tools the product offers, comma separated (their names); empty offers
